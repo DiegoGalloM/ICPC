@@ -120,6 +120,12 @@ Title '4/6  GitHub'
 Push-Location $root
 try {
     $ErrorActionPreference = 'Continue'
+    if ((git status 2>&1 | Out-String) -match 'dubious ownership') {
+        Info 'Git does not recognise you as the owner of this folder yet.'
+        if (-not $Check -and (Ask "Tell git to trust $root ? Only this folder")) {
+            git config --global --add safe.directory ($root -replace '\\', '/')
+        } else { Bad 'git does not trust this folder yet' }
+    }
     $origin = git remote get-url origin 2>$null
     if ($origin) {
         Ok "connected to $origin"
