@@ -1,0 +1,14 @@
+# compiled programs
+*.exe
+*.out
+*.o
+# sample cases that CP Editor saves next to each solution
+*.in
+*.ans
+# local only: never upload these
+tools/codeforces_key.txt
+tools/codeforces_cache.json
+tools/sync.log
+tools/__pycache__/
+WARNING - sync failed.txt
+.vscode/

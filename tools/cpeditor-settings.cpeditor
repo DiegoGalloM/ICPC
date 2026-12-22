@@ -1,0 +1,213 @@
+[General]
+answer_file_save_path=./${basename}_${1-index}.ans
+ask_for_loading_external_changes=true
+auto_complete_parentheses=true
+auto_indent=true
+auto_load_external_changes_if_no_unsaved_modification=true
+auto_remove_parentheses=true
+auto_save=false
+auto_save_interval=1000
+auto_save_interval_type=After the last modification
+auto_uncheck_accepted_testcases=false
+beta=false
+check_on_testcases_with_empty_output=false
+check_update=true
+cursor_width=1
+default_file_paths_for_problem_urls=@Variant(\0\0\0\v\0\0\0\x2\0\0\0\x8e\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0\x65\0\x64\0u\0/\0\x63\0o\0u\0r\0s\0\x65\0/\0\x32\0/\0l\0\x65\0s\0s\0o\0n\0/\0\x32\0/\0(\0\\\0\x64\0+\0)\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0p\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x45\0\x44\0U\0/\0S\0u\0\x66\0\x66\0i\0x\0 \0\x41\0r\0r\0\x61\0y\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x8e\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0\x65\0\x64\0u\0/\0\x63\0o\0u\0r\0s\0\x65\0/\0\x32\0/\0l\0\x65\0s\0s\0o\0n\0/\0\x34\0/\0(\0\\\0\x64\0+\0)\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0t\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x45\0\x44\0U\0/\0S\0\x65\0g\0m\0\x65\0n\0t\0 \0T\0r\0\x65\0\x65\0 \0\x31\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x8e\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0\x65\0\x64\0u\0/\0\x63\0o\0u\0r\0s\0\x65\0/\0\x32\0/\0l\0\x65\0s\0s\0o\0n\0/\0\x35\0/\0(\0\\\0\x64\0+\0)\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0t\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x45\0\x44\0U\0/\0S\0\x65\0g\0m\0\x65\0n\0t\0 \0T\0r\0\x65\0\x65\0 \0\x32\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x8e\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0\x65\0\x64\0u\0/\0\x63\0o\0u\0r\0s\0\x65\0/\0\x32\0/\0l\0\x65\0s\0s\0o\0n\0/\0\x36\0/\0(\0\\\0\x64\0+\0)\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0r\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x45\0\x44\0U\0/\0\x42\0i\0n\0\x61\0r\0y\0 \0S\0\x65\0\x61\0r\0\x63\0h\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x8e\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0\x65\0\x64\0u\0/\0\x63\0o\0u\0r\0s\0\x65\0/\0\x32\0/\0l\0\x65\0s\0s\0o\0n\0/\0\x37\0/\0(\0\\\0\x64\0+\0)\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0~\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x45\0\x44\0U\0/\0\x44\0i\0s\0j\0o\0i\0n\0t\0 \0S\0\x65\0t\0s\0 \0U\0n\0i\0o\0n\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x8e\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0\x65\0\x64\0u\0/\0\x63\0o\0u\0r\0s\0\x65\0/\0\x32\0/\0l\0\x65\0s\0s\0o\0n\0/\0\x39\0/\0(\0\\\0\x64\0+\0)\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0p\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x45\0\x44\0U\0/\0T\0w\0o\0 \0P\0o\0i\0n\0t\0\x65\0r\0s\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x9e\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0\x65\0\x64\0u\0/\0\x63\0o\0u\0r\0s\0\x65\0/\0(\0\\\0\x64\0+\0)\0/\0l\0\x65\0s\0s\0o\0n\0/\0(\0\\\0\x64\0+\0)\0/\0(\0\\\0\x64\0+\0)\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0~\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x45\0\x44\0U\0/\0\x43\0o\0u\0r\0s\0\x65\0 \0\\\0\x31\0 \0L\0\x65\0s\0s\0o\0n\0 \0\\\0\x32\0/\0\\\0\x33\0/\0\\\0\x34), "@Variant(\0\0\0\v\0\0\0\x2\0\0\0\x96\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0(\0?\0:\0g\0r\0o\0u\0p\0/\0[\0^\0/\0]\0+\0/\0)\0?\0\x63\0o\0n\0t\0\x65\0s\0t\0/\0(\0\\\0\x64\0{\0\x36\0,\0}\0)\0/\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0V\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0G\0y\0m\0/\0\\\0\x31\0/\0\\\0\x32)", @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x90\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0(\0?\0:\0g\0r\0o\0u\0p\0/\0[\0^\0/\0]\0+\0/\0)\0?\0\x63\0o\0n\0t\0\x65\0s\0t\0/\0(\0\\\0\x64\0+\0)\0/\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0\x64\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x43\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0t\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0p\0r\0o\0\x62\0l\0\x65\0m\0s\0\x65\0t\0/\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0\\\0\x64\0+\0)\0/\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0\x64\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x43\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\xa8\0.\0*\0\x63\0o\0\x64\0\x65\0\x66\0o\0r\0\x63\0\x65\0s\0\\\0.\0\x63\0o\0m\0/\0(\0?\0:\0p\0r\0o\0\x62\0l\0\x65\0m\0s\0\x65\0t\0/\0)\0?\0g\0y\0m\0(\0?\0:\0P\0r\0o\0\x62\0l\0\x65\0m\0)\0?\0/\0(\0\\\0\x64\0+\0)\0/\0(\0?\0:\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0)\0?\0(\0[\0\x41\0-\0Z\0]\0[\0\x30\0-\0\x39\0]\0?\0)\0.\0*\0\0\0V\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0G\0y\0m\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0X\0.\0*\0\x63\0s\0\x65\0s\0\\\0.\0\x66\0i\0/\0(\0?\0:\0p\0r\0o\0\x62\0l\0\x65\0m\0s\0\x65\0t\0|\0[\0^\0/\0]\0+\0)\0/\0t\0\x61\0s\0k\0/\0(\0\\\0\x64\0+\0)\0.\0*\0\0\0R\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x43\0S\0\x45\0S\0/\0\\\0\x31), @Variant(\0\0\0\v\0\0\0\x2\0\0\0n\0.\0*\0\x61\0t\0\x63\0o\0\x64\0\x65\0r\0\\\0.\0j\0p\0/\0\x63\0o\0n\0t\0\x65\0s\0t\0s\0/\0(\0[\0^\0/\0]\0+\0)\0/\0t\0\x61\0s\0k\0s\0/\0[\0^\0/\0?\0]\0+\0_\0(\0[\0^\0/\0_\0?\0]\0+\0)\0.\0*\0\0\0^\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x41\0t\0\x43\0o\0\x64\0\x65\0r\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0N\0.\0*\0o\0m\0\x65\0g\0\x61\0u\0p\0\\\0.\0\x63\0o\0m\0/\0\x61\0r\0\x65\0n\0\x61\0/\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\\\0w\0-\0]\0+\0)\0.\0*\0\0\0X\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0O\0m\0\x65\0g\0\x61\0U\0p\0/\0\\\0\x31), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x66\0.\0*\0o\0m\0\x65\0g\0\x61\0u\0p\0\\\0.\0\x63\0o\0m\0/\0\x61\0r\0\x65\0n\0\x61\0/\0(\0[\0\\\0w\0-\0]\0+\0)\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0s\0/\0(\0[\0\\\0w\0-\0]\0+\0)\0.\0*\0\0\0^\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0O\0m\0\x65\0g\0\x61\0U\0p\0/\0\\\0\x31\0/\0\\\0\x32), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x46\0.\0*\0k\0\x61\0t\0t\0i\0s\0\\\0.\0\x63\0o\0m\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0s\0/\0(\0[\0\\\0w\0-\0]\0+\0)\0.\0*\0\0\0V\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0K\0\x61\0t\0t\0i\0s\0/\0\\\0\x31), "@Variant(\0\0\0\v\0\0\0\x2\0\0\0H\0.\0*\0o\0n\0l\0i\0n\0\x65\0j\0u\0\x64\0g\0\x65\0\\\0.\0o\0r\0g\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0=\0(\0\\\0\x64\0+\0)\0.\0*\0\0\0P\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0U\0V\0\x61\0/\0\\\0\x31)", @Variant(\0\0\0\v\0\0\0\x2\0\0\0@\0.\0*\0v\0j\0u\0\x64\0g\0\x65\0\\\0.\0n\0\x65\0t\0/\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0[\0\\\0w\0-\0]\0+\0)\0.\0*\0\0\0V\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0v\0J\0u\0\x64\0g\0\x65\0/\0\\\0\x31), @Variant(\0\0\0\v\0\0\0\x2\0\0\0V\0.\0*\0v\0j\0u\0\x64\0g\0\x65\0\\\0.\0n\0\x65\0t\0/\0\x63\0o\0n\0t\0\x65\0s\0t\0/\0(\0\\\0\x64\0+\0)\0#\0p\0r\0o\0\x62\0l\0\x65\0m\0/\0(\0\\\0w\0+\0)\0.\0*\0\0\0\\\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0v\0J\0u\0\x64\0g\0\x65\0/\0\\\0\x31\0/\0\\\0\x32), "@Variant(\0\0\0\v\0\0\0\x2\0\0\0\x36\0.\0*\0u\0s\0\x61\0\x63\0o\0\\\0.\0o\0r\0g\0/\0.\0*\0\x63\0p\0i\0\x64\0=\0(\0\\\0\x64\0+\0)\0.\0*\0\0\0T\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0U\0S\0\x41\0\x43\0O\0/\0\\\0\x31)", @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x44\0.\0*\0\x63\0o\0\x64\0\x65\0\x63\0h\0\x65\0\x66\0\\\0.\0\x63\0o\0m\0/\0.\0*\0p\0r\0o\0\x62\0l\0\x65\0m\0s\0/\0(\0\\\0w\0+\0)\0.\0*\0\0\0Z\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0\x43\0o\0\x64\0\x65\0\x43\0h\0\x65\0\x66\0/\0\\\0\x31), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x38\0.\0*\0s\0p\0o\0j\0\\\0.\0\x63\0o\0m\0/\0p\0r\0o\0\x62\0l\0\x65\0m\0s\0/\0(\0\\\0w\0+\0)\0.\0*\0\0\0R\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0S\0P\0O\0J\0/\0\\\0\x31), "@Variant(\0\0\0\v\0\0\0\x2\0\0\0Z\0.\0*\0\x61\0\x63\0m\0\\\0.\0t\0i\0m\0u\0s\0\\\0.\0r\0u\0/\0p\0r\0o\0\x62\0l\0\x65\0m\0\\\0.\0\x61\0s\0p\0x\0\\\0?\0.\0*\0n\0u\0m\0=\0(\0\\\0\x64\0+\0)\0.\0*\0\0\0T\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0T\0i\0m\0u\0s\0/\0\\\0\x31)"
+default_language=C++
+default_time_limit=5000
+detached_run_terminal_arguments=-e
+detached_run_terminal_program=xterm
+display_eoln_in_diff=false
+display_stopwatch=true
+display_test_case_length_limit=500000
+editor_font=@Variant(\0\0\0@\0\0\0\x1a\0\x43\0\x61\0s\0\x63\0\x61\0\x64\0i\0\x61\0 \0M\0o\0n\0o@$\0\0\0\0\0\0\xff\xff\xff\xff\x5\x1\0\x32\x10)
+editor_theme=Monokai
+error_message_color=red
+extra_bottom_margin=false
+file_problem_binding=C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2294/A.cpp, https://codeforces.com/contest/2294/problem/A, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2294/B.cpp, https://codeforces.com/contest/2294/problem/B, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2295/A.cpp, https://codeforces.com/contest/2295/problem/A, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2295/B.cpp, https://codeforces.com/contest/2295/problem/B, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2295/C.cpp, https://codeforces.com/contest/2295/problem/C, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2295/D.cpp, https://codeforces.com/contest/2295/problem/D, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2295/E.cpp, https://codeforces.com/contest/2295/problem/E, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2295/F.cpp, https://codeforces.com/contest/2295/problem/F, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2295/G.cpp, https://codeforces.com/contest/2295/problem/G, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/1352/C.cpp, https://codeforces.com/contest/1352/problem/C, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/1850/E.cpp, https://codeforces.com/contest/1850/problem/E, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/1862/C.cpp, https://codeforces.com/contest/1862/problem/C, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/1873/E.cpp, https://codeforces.com/contest/1873/problem/E, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/1915/C.cpp, https://codeforces.com/contest/1915/problem/C, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2014/C.cpp, https://codeforces.com/contest/2014/problem/C, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2091/B.cpp, https://codeforces.com/contest/2091/problem/B, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2091/D.cpp, https://codeforces.com/contest/2091/problem/D, C:/Users/diego/Downloads/Dev/ICPC/Codeforces/2232/B.cpp, https://codeforces.com/contest/2232/problem/B, C:/Users/diego/Downloads/Dev/ICPC/EDU/Binary Search/1/A.cpp, https://codeforces.com/edu/course/2/lesson/6/1/practice/contest/283911/problem/A, C:/Users/diego/Downloads/Dev/ICPC/EDU/Binary Search/1/B.cpp, https://codeforces.com/edu/course/2/lesson/6/1/practice/contest/283911/problem/B, C:/Users/diego/Downloads/Dev/ICPC/EDU/Binary Search/1/C.cpp, https://codeforces.com/edu/course/2/lesson/6/1/practice/contest/283911/problem/C, C:/Users/diego/Downloads/Dev/ICPC/EDU/Binary Search/1/D.cpp, https://codeforces.com/edu/course/2/lesson/6/1/practice/contest/283911/problem/D
+first_time_user=false
+force_close=false
+format_on_auto_save=false
+format_on_manual_save=false
+hide_stopwatch_result=false
+highlight_error_line=false
+html_diff_viewer_length_limit=50000
+input_file_save_path=./${basename}_${1-index}.in
+locale=English
+maximized_window=false
+message_length_limit=20000
+message_logger_font=@Variant(\0\0\0@\0\0\0\x1a\0\x43\0\x61\0s\0\x63\0\x61\0\x64\0i\0\x61\0 \0M\0o\0n\0o@\"\0\0\0\0\0\0\xff\xff\xff\xff\x5\x1\0\x32\x10)
+number_of_problems_in_contest=5
+opacity=100
+open_file_length_limit=20000
+open_old_file_for_old_problem_url=true
+output_display_length_limit=500000
+output_length_limit=500000
+promotion_dialog_shown=true
+replace_tabs=false
+restore_old_problem_url=true
+run_on_empty_testcase=false
+save_faster=false
+save_file_on_compilation=true
+save_file_on_execution=false
+save_tests=true
+show_compile_and_run_only=false
+show_only_monospaced_font=true
+tab_jump_out_parentheses=false
+tab_width=4
+test_case_maximum_height=300
+test_cases_font=@Variant(\0\0\0@\0\0\0\x1a\0\x43\0\x61\0s\0\x63\0\x61\0\x64\0i\0\x61\0 \0M\0o\0n\0o@\"\0\0\0\0\0\0\xff\xff\xff\xff\x5\x1\0\x32\x10)
+testcases_matching_rules=@Variant(\0\0\0\v\0\0\0\x2\0\0\0\x10\0(\0.\0*\0)\0\\\0.\0i\0n\0\0\0\f\0\\\0\x31\0.\0\x61\0n\0s), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x10\0(\0.\0*\0)\0\\\0.\0i\0n\0\0\0\f\0\\\0\x31\0.\0o\0u\0t)
+toggle_stopwatch_on_tab_switch=false
+ui_style=Dark Fusion
+use_custom_application_font=false
+view_mode=split
+warn_message_color=yellow
+wrap_text=false
+
+[Language%20Config]
+C%2B%2B\snippet\aho-corasick="#define rep(i, a, b) for (int i = a; i < (b); ++i)\n#define sz(x) (int)(x).size()\ntypedef vector<int> vi;\n\nstruct AhoCorasick {\n    enum {alpha = 26, first = 'a'}; // change t h i s !\n    struct Node {\n        // (nmatches i s optional )\n        int back, next[alpha], start = -1, end = -1, nmatches = 0;\n        Node(int v) { memset(next, v, sizeof(next)); }\n    };\n    vector<Node> N;\n    vi backp;\n    void insert(string& s, int j) {\n        assert(!s.empty());\n        int n = 0;\n        for (char c : s) {\n            int& m = N[n].next[c - first];\n            if (m == -1) { n = m = sz(N); N.emplace_back(-1); }\n            else n = m;\n        }\n        if (N[n].end == -1) N[n].start = j;\n        backp.push_back(N[n].end);\n        N[n].end = j;\n        N[n].nmatches++;\n    }\n    AhoCorasick(vector<string>& pat) : N(1, -1) {\n        rep(i,0,sz(pat)) insert(pat[i], i);\n        N[0].back = sz(N);\n        N.emplace_back(0);\n        queue<int> q;\n        for (q.push(0); !q.empty(); q.pop()) {\n            int n = q.front(), prev = N[n].back;\n            rep(i,0,alpha) {\n                int &ed = N[n].next[i], y = N[prev].next[i];\n                if (ed == -1) ed = y;\n                else {\n                    N[ed].back = y;\n                    (N[ed].end == -1 ? N[ed].end : backp[N[ed].start])\n                        = N[y].end;\n                    N[ed].nmatches += N[y].nmatches;\n                    q.push(ed);\n                }\n            }\n        }\n    }\n    vi find(string word) {\n        int n = 0;\n        vi res; // l l count = 0;\n        for (char c : word) {\n            n = N[n].next[c - first];\n            res.push_back(N[n].end);\n            // count += N[n ] . nmatches ;\n        }\n        return res;\n    }\n    vector<vi> findAll(vector<string>& pat, string word) {\n        vi r = find(word);\n        vector<vi> res(sz(word));\n        rep(i,0,sz(word)) {\n            int ind = r[i];\n            while (ind != -1) {\n                res[i - sz(pat[ind]) + 1].push_back(ind);\n                ind = backp[ind];\n            }\n        }\n        return res;\n    }\n};\n"
+C%2B%2B\snippet\binary-lifting="// Usage: pass in a vector of parents to initialize\n// Everything is 0-indexed\nclass Tree {\n  // From USACO Guide\n  private:\n\tconst int log2dist;\n\tvector<int> par;\n\tvector<vector<int>> pow2ends;\n  \n  public:\n\tTree(const vector<int> &parents)\n\t    : log2dist(std::ceil(std::log2(parents.size() + 1))), par(parents),\n\t      pow2ends(parents.size(), vector<int>(log2dist + 1)) {\n\t\t\n\t\t// pow2ends[n][k] contains the 2^kth parent of node n\n\t\t// if there is no 2^kth parent, the value is -1\n\t\tfor (int n = 0; n < par.size(); n++) { pow2ends[n][0] = par[n]; }\n\t\tfor (int p = 1; p <= log2dist; p++) {\n\t\t\tfor (int n = 0; n < par.size(); n++) {\n\t\t\t\tint halfway = pow2ends[n][p - 1];\n\t\t\t\tif (halfway == -1) {\n\t\t\t\t\tpow2ends[n][p] = -1;\n\t\t\t\t} else {\n\t\t\t\t\tpow2ends[n][p] = pow2ends[halfway][p - 1];\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\t/** @return the kth parent of node n */\n\tint kth_parent(int n, int k) {\n\t\tint at = n;\n\t\t// break down k into powers of 2 by looping through its bits\n\t\tfor (int pow = 0; pow <= log2dist; pow++) {\n\t\t\tif ((k & (1 << pow)) != 0) {\n\t\t\t\tat = pow2ends[at][pow];\n\t\t\t\tif (at == -1) {\n\t\t\t\t\tbreak;  // stop when we're past the root\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\treturn at;\n\t}\n};\n"
+C%2B%2B\snippet\binary-search="// First x where ok(x) is true. Needs: false false ... false true true ... true\n// Invariant: ok(l) is false, ok(r) is true. The answer is r.\n// On an array of size n: l = -1, r = n (r == n means \"not found\").\n// On the answer: l = a value that never works, r = a value that always works.\nll l = -1, r = n;\nwhile (r - l > 1) {\n    ll m = l + (r - l) / 2;\n    if (ok(m)) r = m;\n    else l = m;\n}\n// answer: r\n"
+C%2B%2B\snippet\binexp="// Usage: a^b % m\nlong long binexp(long long a, long long b, long long m = 1000000007) {\n    long long res = 1;\n    while (b) {\n        if (b & 1) {\n            res = (res * a) % m;\n        }\n\n        a = (a * a) % m;\n        b >>= 1;\n    }\n\n    return res;\n}\n"
+C%2B%2B\snippet\dbg="// Usage: dbg(x); dbg(l, r, m);   prints to stderr, so it never breaks the output\n#define dbg(...) cerr << \"[\" << #__VA_ARGS__ << \"]:\", _dbg(__VA_ARGS__)\ntemplate <typename... A> void _dbg(const A&... a) { ((cerr << \" \" << a), ...); cerr << \"\\n\"; }\n"
+C%2B%2B\snippet\dinic="// Usage: Dinic d(N) -> d.max_flow(source, sink)\n\nconst long long INF = 2e18;\n\nstruct Dinic {\n\tstruct Edge {\n\t\tint v; long long flow, cap;\n\t};\n\t\n\tint n;\n\tvector<Edge> EL;\n\tvector<vector<int>> AL;\n\tvector<int> cur, dist;\n\t\n\tDinic (int _n) {\n\t\tn = _n;\n\t\tAL.assign(n, vector<int>());\n\t\tcur.assign(n, 0);\n\t\tdist.assign(n, -1);\n\t}\n\t\n\tvoid add_edge(int u, int v, long long cap) {\n\t\tAL[u].push_back(EL.size());\n\t\tEL.push_back({v, 0, cap});\n\t\t\n\t\tAL[v].push_back(EL.size());\n\t\tEL.push_back({u, 0, 0});\n\t}\n\t\n\tbool bfs(int s, int t) {\n\t\tqueue<int> q;\n\t\tq.push(s);\n\t\t\n\t\tdist.assign(n, -1);\n\t\tdist[s] = 0;\n\t\t\n\t\twhile (!q.empty()) {\n\t\t\tint u = q.front();\n\t\t\tq.pop();\n\t\t\t\n\t\t\tfor (auto& idx : AL[u]) {\n\t\t\t\tEdge& e = EL[idx];\n\t\t\t\tif (dist[e.v] != -1) continue;\n\t\t\t\tif (e.cap == e.flow) continue;\n\t\t\t\t\n\t\t\t\tdist[e.v] = dist[u] + 1;\n\t\t\t\tq.push(e.v);\n\t\t\t}\n\t\t}\n\t\t\n\t\treturn (dist[t] != -1);\n\t}\n\t\n\tlong long dfs(int u, int t, long long flow) {\n\t\tif (u == t or !flow) return flow;\n\t\t\n\t\tfor (int& i = cur[u]; i < AL[u].size(); i++) {\n\t\t\tint idx = AL[u][i];\n\t\t\tEdge& e = EL[idx];\n\t\t\t\n\t\t\tif (dist[e.v] != dist[u] + 1) continue;\n\t\t\tif (e.cap == e.flow) continue;\n\t\t\t\n\t\t\tlong long max_delta = e.cap - e.flow;\n\t\t\tlong long mid_delta = min(flow, max_delta);\n\t\t\tlong long real_delta = dfs(e.v, t, mid_delta);\n\t\t\t\n\t\t\tif (real_delta) {\n\t\t\t\te.flow += real_delta;\n\t\t\t\tEL[idx^1].flow -= real_delta;\n\t\t\t\treturn real_delta;\n\t\t\t}\n\t\t}\n\t\t\n\t\treturn 0;\n\t}\n\t\n\tlong long max_flow(int s, int t) {\n\t\tlong long flow = 0;\n\t\t\n\t\twhile (bfs(s, t)) {\n\t\t\tcur.assign(n, 0);\n\t\t\t\n\t\t\twhile (true) {\n\t\t\t\tlong long pushed = dfs(s, t, INF);\n\t\t\t\t\n\t\t\t\tif (!pushed) break;\n\t\t\t\t\n\t\t\t\tflow += pushed;\n\t\t\t}\n\t\t}\n\t\t\n\t\treturn flow;\n\t}\n};\n"
+C%2B%2B\snippet\dsu="// Usage: UnionFind(n). unionSet() merges sets\ntypedef vector<int> vi;\n\nclass UnionFind {                                // OOP style\nprivate:\n  vi p, rank, setSize;                           // vi p is the key part\n  int numSets;\npublic:\n  UnionFind(int N) {\n    p.assign(N, 0); for (int i = 0; i < N; ++i) p[i] = i;\n    rank.assign(N, 0);                           // optional speedup\n    setSize.assign(N, 1);                        // optional feature\n    numSets = N;                                 // optional feature\n  }\n\n  int findSet(int i) { return (p[i] == i) ? i : (p[i] = findSet(p[i])); }\n  bool isSameSet(int i, int j) { return findSet(i) == findSet(j); }\n\n  int numDisjointSets() { return numSets; }      // optional\n  int sizeOfSet(int i) { return setSize[findSet(i)]; } // optional\n\n  void unionSet(int i, int j) {\n    if (isSameSet(i, j)) return;                 // i and j are in same set\n    int x = findSet(i), y = findSet(j);          // find both rep items\n    if (rank[x] > rank[y]) swap(x, y);           // keep x 'shorter' than y\n    p[x] = y;                                    // set x under y\n    if (rank[x] == rank[y]) ++rank[y];           // optional speedup\n    setSize[y] += setSize[x];                    // combine set sizes at y\n    --numSets;                                   // a union reduces numSets\n  }\n};\n"
+C%2B%2B\snippet\fenwick="template <class T, int... Ns> struct BIT {\n\tT val = 0;\n\tvoid upd(T v) { val += v; }\n\tT query() { return val; }\n};\n\ntemplate <class T, int N, int... Ns> struct BIT<T, N, Ns...> {\n\tBIT<T, Ns...> bit[N + 1];\n\ttemplate <typename... Args> void upd(int pos, Args... args) {\n\t\tfor (; pos <= N; pos += (pos & -pos)) bit[pos].upd(args...);\n\t}\n\ttemplate <typename... Args> T sum(int r, Args... args) {\n\t\tT res = 0;\n\t\tfor (; r; r -= (r & -r)) res += bit[r].query(args...);\n\t\treturn res;\n\t}\n\ttemplate <typename... Args> T query(int l, int r, Args... args) {\n\t\treturn sum(r, args...) - sum(l - 1, args...);\n\t}\n};  // BIT<int,10,10> gives a 2D BIT\n\nBIT<int, 1000, 1000> B;\n"
+C%2B%2B\snippet\hashing="typedef uint64_t ull;\nstruct H {\n\tull x; H(ull x=0) : x(x) {}\n\tH operator+ (H o) { return x + o.x + (x + o.x < x); }\n\tH operator- (H o) { return *this + ~o.x; }\n\tH operator* (H o) { auto m = (__uint128_t)x * o.x;\n\t    return H((ull)m) + (ull)(m >> 64); }\n\tull get() const { return x + !~x; }\n\tbool operator==(H o) const { return get() == o.get(); }\n\tbool operator< (H o) const { return get() < o.get(); }\n};\n\nstatic const H C = (ll)1e11+3;\n\nstruct HashInterval {\n\tvector<H> ha, pw;\n\tHashInterval(string &str) : ha(str.size() + 1), pw(ha) {\n\t\tpw[0] = 1;\n\t\tfor (int i = 0; i < str.size(); i++) {\n\t\t\tha[i+1] = ha[i] * C + str[i];\n\t\t\tpw[i+1] = pw[i] * C;\n\t\t}\n\t}\n\tH hashInterval(int a, int b) { // [a, b)\n\t\treturn ha[b] - ha[a] * pw[b-a];\n\t}\n\tvoid extend(int oldsz, string& str) {\n\t\tha.resize(str.size() + 1);\n\t\tpw.resize(str.size() + 1);\n\t\tfor (int i = oldsz; i < str.size(); i++) {\n\t\t\tha[i+1] = ha[i] * C + str[i];\n\t\t\tpw[i+1] = pw[i] * C;\n\t\t}\n\t}\n};\n"
+C%2B%2B\snippet\hld="// pair with segtree\n// Example: path/subtree set, path/subtree max\nstruct HLD {\n\tint n, r, time = 0;\n\tvector<vector<int>> AL;\n\tvector<int> pos, size, par, root, dist;\n\tSegtree st;\n\t\n\tHLD(vector<vector<int>>& _AL, int _r) {\n\t\tr = _r; AL = _AL; n = AL.size();\n\t\t\n\t\tpos.assign(n, 0);\n\t\tsize.assign(n, 1);\n\t\tpar.assign(n, -1);\n\t\troot.assign(n, r);\n\t\tdist.assign(n, 0);\n\t\tst = Segtree(n);\n\t\t\n\t\tdfs_sz(r); dfs_hld(r);\n\t}\n\t\n\tvoid dfs_sz(int u) {\n\t\tif (par[u] != -1) {\n\t\t\tAL[u].erase(find(AL[u].begin(), AL[u].end(), par[u]));\n\t\t}\n\t\tfor (auto& v : AL[u]) {\n\t\t\tdist[v] = dist[u] + 1;\n\t\t\tpar[v] = u;\n\t\t\tdfs_sz(v);\n\t\t\tsize[u] += size[v];\n\t\t\tif (size[v] > size[AL[u][0]]) swap(v, AL[u][0]);\n\t\t}\n\t}\n\t\n\tvoid dfs_hld(int u) {\n\t\tpos[u] = time++;\n\t\tfor (auto& v : AL[u]) {\n\t\t\troot[v] = (v == AL[u][0] ? root[u]:v);\n\t\t\tdfs_hld(v);\n\t\t}\n\t}\n\n    int update_node(int i, int v) {\n\t\treturn st.update(pos[i], pos[i], v);\n\t}\n\n    int update_subtree(int i, int v) {\n\t\treturn st.update(pos[i], pos[i] + size[i] - 1, v);\n\t}\n\t\n\tvoid update_path(int u, int v, int w) {\n\t\twhile (root[u] != root[v]) {\n\t\t\tif (dist[root[u]] < dist[root[v]]) swap(u, v);\n\t\t\tst.update(pos[root[u]], pos[u], w);\t\n\t\t\tu = par[root[u]];\n\t\t}\n\t\tif (dist[u] > dist[v]) swap(u, v);\n\t\tst.update(pos[u], pos[v], w);\n\t}\n\t\n\tint query_node(int i) {\n\t\treturn st.query(pos[i], pos[i]);\n\t}\n\n    int query_subtree(int i) {\n\t\treturn st.query(pos[i], pos[i] + size[i] - 1);\n\t}\n\n    int query_path(int u, int v) {\n\t\tint res = -INF;\n\t\twhile (root[u] != root[v]) {\n\t\t\tif (dist[root[u]] < dist[root[v]]) swap(u, v);\n\t\t\tres = max(res, st.query(pos[root[u]], pos[u]));\t\n\t\t\tu = par[root[u]];\n\t\t}\n\t\tif (dist[u] > dist[v]) swap(u, v);\n\t\tres = max(res, st.query(pos[u], pos[v]));\n\t\treturn res;\n\t}\n};\n"
+C%2B%2B\snippet\lca="// Usage: preprocess(0) after adj init\nint n, l;\nvector<vector<int>> adj;\n\nint timer;\nvector<int> tin, tout;\nvector<vector<int>> up;\n\nvoid dfs(int v, int p)\n{\n    tin[v] = ++timer;\n    up[v][0] = p;\n    for (int i = 1; i <= l; ++i)\n        up[v][i] = up[up[v][i-1]][i-1];\n\n    for (int u : adj[v]) {\n        if (u != p)\n            dfs(u, v);\n    }\n\n    tout[v] = ++timer;\n}\n\nbool is_ancestor(int u, int v)\n{\n    return tin[u] <= tin[v] && tout[u] >= tout[v];\n}\n\nint lca(int u, int v)\n{\n    if (is_ancestor(u, v))\n        return u;\n    if (is_ancestor(v, u))\n        return v;\n    for (int i = l; i >= 0; --i) {\n        if (!is_ancestor(up[u][i], v))\n            u = up[u][i];\n    }\n    return up[u][0];\n}\n\nvoid preprocess(int root) {\n    tin.resize(n);\n    tout.resize(n);\n    timer = 0;\n    l = ceil(log2(n));\n    up.assign(n, vector<int>(l + 1));\n    dfs(root, root);\n}\n"
+C%2B%2B\snippet\li-chao-tree="typedef complex<ll> point;\n\nstruct LiChaoTree {\n    ll f(point a, ll x) {\n        return a.real() * x + a.imag();\n    }\n\n    int n;\n    vector<point> line;\n\n    // Constructor: n is the maximum X coordinate, inf is the dummy high value\n    LiChaoTree(int max_x) {\n        n = max_x;\n        int sz = 1;\n        while (sz < n) sz <<= 1;\n        line.assign(2 * sz, {0, INF}); \n    }\n\n    void add_line(point nw, int v = 1, int l = 0, int r = -1) {\n        if (r == -1) r = n;\n        int m = l + (r - l) / 2;\n        \n        bool lef = f(nw, l) < f(line[v], l);\n        bool mid = f(nw, m) < f(line[v], m);\n        \n        if (mid) {\n            swap(line[v], nw);\n        }\n        if (r - l == 1) return; \n        else if (lef != mid) {\n            add_line(nw, 2 * v, l, m);\n        } \n        else {\n            add_line(nw, 2 * v + 1, m, r);\n        }\n    }\n\n    ll get(int x, int v = 1, int l = 0, int r = -1) {\n        if (r == -1) r = n;\n        int m = l + (r - l) / 2;\n        \n        if (r - l == 1) return f(line[v], x);\n        else if (x < m) {\n            return min(f(line[v], x), get(x, 2 * v, l, m));\n        } \n        else {\n            return min(f(line[v], x), get(x, 2 * v + 1, m, r));\n        }\n    }\n};\n"
+C%2B%2B\snippet\ncr-dp="// Usage: run binomialInit(), then binomial\nvector<vector<int>> dp(N + 1, vector<int>(K + 1, 0));\n\nvoid binomialInit() {\n    // base cases described above\n\tfor (int i = 0; i <= n; i++) {\n\t\t/*\n\t\t * i choose 0 is always 1 since there is exactly one way\n\t\t * to choose 0 elements from a set of i elements\n\t\t * (don't choose anything)\n\t\t */\n\t\tdp[i][0] = 1;\n\t\t/*\n\t\t * i choose i is always 1 since there is exactly one way\n\t\t * to choose i elements from a set of i elements\n\t\t * (choose every element in the set)\n\t\t */\n\t\tif (i <= k) { dp[i][i] = 1; }\n\t}\n}\n\n/** @return nCk mod p using dynamic programming */\nint binomial(int n, int k, int p) {\n\t// dp[i][j] stores iCj\n\n\tfor (int i = 0; i <= n; i++) {\n\t\tfor (int j = 1; j <= min(i, k); j++) {\n\t\t\tif (i != j) {  // skips over the base cases\n\t\t\t\t// uses the recurrence relation above\n\t\t\t\tdp[i][j] = (dp[i - 1][j - 1] + dp[i - 1][j]) % p;\n\t\t\t}\n\t\t}\n\t}\n\n\treturn dp[n][k];  // returns nCk modulo p\n}\n"
+C%2B%2B\snippet\point="template <class T> int sgn(T x) { return (x > 0) - (x < 0); }\n\ntemplate <class T>\nstruct Point {\n    typedef Point P;\n    T x, y;\n\n    explicit Point(T x = 0, T y = 0) : x(x), y(y) {}\n\n    bool operator<(P p) const { return tie(x, y) < tie(p.x, p.y); }\n    bool operator==(P p) const { return tie(x, y) == tie(p.x, p.y); }\n    P operator+(P p) const { return P(x + p.x, y + p.y); }\n    P operator-(P p) const { return P(x - p.x, y - p.y); }\n    P operator*(T d) const { return P(x * d, y * d); }\n    P operator/(T d) const { return P(x / d, y / d); }\n\n    T dot(P p) const { return x * p.x + y * p.y; }\n    T cross(P p) const { return x * p.y - y * p.x; }\n    T cross(P a, P b) const { return (a - *this).cross(b - *this); }\n    T dist2() const { return x * x + y * y; }\n    double dist() const { return sqrt((double)dist2()); }\n\n    // angle to x=axis in interval [-pi, pi]\n    double angle() const { return atan2(y, x); }\n    P unit() const { return *this / dist(); } // makes dist()=1\n    P perp() const { return P(-y, x); }        // rotates +90 degrees\n    P normal() const { return perp().unit(); }\n\n    // returns point rotated 'a' radians ccw around the origin\n    P rotate(double a) const {\n        return P(x * cos(a) - y * sin(a), x * sin(a) + y * cos(a));\n    }\n\n    friend ostream& operator<<(ostream& os, P p) {\n        return os << \"(\" << p.x << \",\" << p.y << \")\";\n    }\n};\n"
+C%2B%2B\snippet\random="// Usage: rng();\nmt19937_64 rng(chrono::steady_clock::now().time_since_epoch().count());\n// Get random integer in range\nconst int B = uniform_int_distribution<int>(lb, ub)(rng);\n// Shuffle an array\nshuffle(a.begin(), a.end(), rng);\n"
+C%2B%2B\snippet\scc="vector<bool> visited; // keeps track of which vertices are already visited\n\n// runs depth first search starting at vertex v.\n// each visited vertex is appended to the output vector when dfs leaves it.\nvoid dfs(int v, vector<vector<int>> const& adj, vector<int> &output) {\n    visited[v] = true;\n    for (auto u : adj[v])\n        if (!visited[u])\n            dfs(u, adj, output);\n    output.push_back(v);\n}\n\n// input: adj -- adjacency list of G\n// output: components -- the strongy connected components in G\n// output: adj_cond -- adjacency list of G^SCC (by root vertices)\nvoid strongly_connected_components(vector<vector<int>> const& adj,\n                                  vector<vector<int>> &components,\n                                  vector<vector<int>> &adj_cond) {\n    int n = adj.size();\n    components.clear(), adj_cond.clear();\n\n    vector<int> order; // will be a sorted list of G's vertices by exit time\n\n    visited.assign(n, false);\n\n    // first series of depth first searches\n    for (int i = 0; i < n; i++)\n        if (!visited[i])\n            dfs(i, adj, order);\n\n    // create adjacency list of G^T\n    vector<vector<int>> adj_rev(n);\n    for (int v = 0; v < n; v++)\n        for (int u : adj[v])\n            adj_rev[u].push_back(v);\n\n    visited.assign(n, false);\n    reverse(order.begin(), order.end());\n\n    vector<int> roots(n, 0); // gives the root vertex of a vertex's SCC\n\n    // second series of depth first searches\n    for (auto v : order)\n        if (!visited[v]) {\n            std::vector<int> component;\n            dfs(v, adj_rev, component);\n            components.push_back(component);\n            int root = *component.begin();\n            for (auto u : component)\n                roots[u] = root;\n        }\n\n    // add edges to condensation graph\n    adj_cond.assign(n, {});\n    for (int v = 0; v < n; v++)\n        for (auto u : adj[v])\n            if (roots[v] != roots[u])\n                adj_cond[roots[v]].push_back(roots[u]);\n}\n"
+C%2B%2B\snippet\sieve="// Usage: sieve(); p -> list of primes up to N\nconst int N = 10000000;\nbitset<N + 1> bs;\nvector<int> p;\n\nvoid sieve() {\n    bs.set();\n    bs[0] = bs[1] = false;\n\n    for (long long i = 2; i <= N; i++) {\n        if (!bs[i]) continue;\n        for (long long j = i * i; j <= N; j += i) bs[j] = false;\n        p.push_back(i);\n    }\n}\n"
+C%2B%2B\snippet\skeleton-elinto="#include <bits/stdc++.h>\nusing namespace std;\n\n#define ln \"\\n\"\n#define fast_cin() \\\n    ios_base::sync_with_stdio(false); \\\n    cin.tie(NULL)\n#define iofiles() \\\n    freopen(\"input.in\", \"r\", stdin); \\\n    freopen(\"output.out\", \"w\", stdout)\n#define dbg(...) __f(#__VA_ARGS__, __VA_ARGS__)\ntemplate <typename Arg1>\nvoid __f(const char *name, Arg1 &&arg1) { cout << name << \": \" << arg1 << endl; }\ntemplate <typename Arg1, typename... Args>\nvoid __f(const char *names, Arg1 &&arg1, Args &&... args) {\n    const char *comma = strchr(names + 1, ',');\n    cout.write(names, comma - names) << \": \" << arg1 << \" |\";\n    __f(comma + 1, args...);\n}\n\n#define ll long long\n#define int ll\n#define ld long double\n#define pb push_back\n\nconst ll INF = LLONG_MAX / 4;\nconst ld PI = acos(-1);\nconst int MOD = 1000000007;\nconst double eps = 1e-9;\n\nvoid solve() {\n    \n}\n\nsigned main() {\n    fast_cin();\n    \n    int T = 1;\n    cin >> T;\n    for (int i = 1; i <= T; i++) {\n        solve(  );\n    }\n\n    return 0;\n}\n// g++ A.cpp && ./a.out <input.in>output.out\n"
+C%2B%2B\snippet\sparse-table="// Usage: SparseTable(array) to build, st.query to query.\n// Uses min, but works with any segtree-able function\nstruct SparseTable {\n\tvector<vector<int>> st;\n\tint k;\n\t\n\t\n\tSparseTable(vector<int>& a) {\n\t\tint n = a.size();\n\t\tk = __lg(n);\n\t\t\n\t\tst.assign(k + 1, vector<int>(n));\n\t\t\n\t\tfor (int i = 0; i < n; i++) {\n\t\t\tst[0][i] = a[i];\n\t\t}\n\t\t\n\t\tfor (int i = 1; i <= k; i++) {\n\t\t\tfor (int j = 0; j + (1<<i) <= n; j++) {\n\t\t\t\tst[i][j] = min(st[i-1][j], st[i-1][j + (1 << (i - 1))]);\n\t\t\t}\n\t\t}\n\t}\n\t\n\tint query(int l, int r) {\n\t\tint i = __lg(r - l + 1);\n\t\t\n\t\treturn min(st[i][l], st[i][r - (1 << i) + 1]);\n\t}\n};\n"
+
+[cf]
+enable=false
+path=cf
+show_toast_messages=true
+
+[clang_format]
+arguments=
+program=clang-format
+style=BasedOnStyle: Google
+
+[competitive_companion]
+connection_port=10045
+enable=true
+head_comments="Problem: ${json.name}\nContest: ${json.group}\nURL: ${json.url}\nLimits: ${json.timeLimit} ms, ${json.memoryLimit} MB\nStarted: ${time}"
+head_comments_powered_by_cp_editor=false
+head_comments_time_format=yyyy-MM-dd HH:mm
+open_new_tab=true
+set_time_limit_for_tab=false
+
+[cpp]
+compile_command="C:/msys64/ucrt64/bin/g++.exe -std=c++20 -O2 -g -static -Wall -Wextra -Wshadow -Wfatal-errors -D_GLIBCXX_ASSERTIONS -fsanitize=undefined -fsanitize-undefined-trap-on-error"
+compiler_output_codec=UTF-8
+output_path=${tmpdir}/${basename}
+parentheses=@Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0(\0\0\0\x2\0\0\0)\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0{\0\0\0\x2\0\0\0}\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0[\0\0\0\x2\0\0\0]\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0\"\0\0\0\x2\0\0\0\"\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0'\0\0\0\x2\0\0\0'\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1)
+run_arguments=
+template_cursor_position_offset_characters=7
+template_cursor_position_offset_type=end
+template_cursor_position_regex=solve\\(\\)
+template_path=C:/Users/diego/Downloads/Dev/ICPC/templates/template.cpp
+
+[default_path]
+action\add_pairs_of_test_cases\changes=testcase
+action\add_pairs_of_test_cases\uses=${testcase}
+action\custom_checker\changes=checker
+action\custom_checker\uses=${checker}
+action\export_and_import_settings\changes=settings
+action\export_and_import_settings\uses=${settings}
+action\export_and_load_session\changes=session
+action\export_and_load_session\uses=${session}
+action\extract_and_load_snippets\changes=snippets
+action\extract_and_load_snippets\uses=${snippets}
+action\load_single_test_case\changes=testcase
+action\load_single_test_case\uses=${testcase}
+action\open_contest\changes="contest, file, testcase, checker"
+action\open_contest\uses=${contest}
+action\open_file\changes="file, testcase, checker"
+action\open_file\uses=${file}
+action\save_file\changes="file, testcase, checker"
+action\save_file\uses=${file}
+action\save_test_case_to_a_file\changes=testcase
+action\save_test_case_to_a_file\uses=${testcase}
+names_and_paths=@Variant(\0\0\0\v\0\0\0\x2\0\0\0\xe\0\x63\0h\0\x65\0\x63\0k\0\x65\0r\0\0\0\x42\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\b\0\x66\0i\0l\0\x65\0\0\0\x42\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x10\0s\0\x65\0t\0t\0i\0n\0g\0s\0\0\0N\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0t\0o\0o\0l\0s), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x10\0s\0n\0i\0p\0p\0\x65\0t\0s\0\0\0h\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43\0/\0t\0\x65\0m\0p\0l\0\x61\0t\0\x65\0s\0/\0s\0n\0i\0p\0p\0\x65\0t\0s), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\x10\0t\0\x65\0s\0t\0\x63\0\x61\0s\0\x65\0\0\0\x42\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\xe\0\x63\0o\0n\0t\0\x65\0s\0t\0\0\0\x42\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43), @Variant(\0\0\0\v\0\0\0\x2\0\0\0\xe\0s\0\x65\0s\0s\0i\0o\0n\0\0\0\x42\0\x43\0:\0/\0U\0s\0\x65\0r\0s\0/\0\x64\0i\0\x65\0g\0o\0/\0\x44\0o\0w\0n\0l\0o\0\x61\0\x64\0s\0/\0\x44\0\x65\0v\0/\0I\0\x43\0P\0\x43)
+
+[hot_exit]
+auto_save=false
+auto_save_interval=20000
+enable=true
+
+[hotkey]
+change_view_mode=Ctrl+E
+compile=
+compile_run=Ctrl+B
+format=
+kill=
+run=Ctrl+Shift+B
+snippets=
+
+[java]
+class_name=Main
+compile_command=javac
+compiler_output_codec=UTF-8
+output_path=${tmpdir}
+parentheses=@Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0(\0\0\0\x2\0\0\0)\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0{\0\0\0\x2\0\0\0}\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0[\0\0\0\x2\0\0\0]\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0\"\0\0\0\x2\0\0\0\"\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0'\0\0\0\x2\0\0\0'\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1)
+run_arguments=
+run_command=java
+template_cursor_position_offset_characters=0
+template_cursor_position_offset_type=end
+template_cursor_position_regex=
+template_path=
+
+[lsp]
+args_cpp=
+args_java=
+args_python=-m pyls
+delay_cpp=1000
+delay_java=2000
+delay_python=2000
+path_cpp=clangd
+path_java=
+path_python=python
+use_autocomplete_cpp=false
+use_autocomplete_java=false
+use_autocomplete_python=false
+use_linting_cpp=false
+use_linting_java=false
+use_linting_python=false
+
+[proxy]
+enabled=false
+host_name=127.0.0.1
+password=
+port=1080
+type=System
+user=
+
+[python]
+parentheses=@Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0(\0\0\0\x2\0\0\0)\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0{\0\0\0\x2\0\0\0}\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0[\0\0\0\x2\0\0\0]\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0\"\0\0\0\x2\0\0\0\"\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1), @Variant(\0\0\0\t\0\0\0\x5\0\0\0\x2\0\0\0'\0\0\0\x2\0\0\0'\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\x2\0\0\0\x1)
+run_arguments=
+run_command=python
+template_cursor_position_offset_characters=0
+template_cursor_position_offset_type=end
+template_cursor_position_regex=
+template_path=
+
+[wakatime]
+api_key=
+enable=false
+path=wakatime
+proxy=false
+
+[yapf]
+arguments=-m yapf
+program=python
+style="[style]\nbased_on_style = pep8"
