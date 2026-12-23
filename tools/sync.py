@@ -104,6 +104,35 @@ def signed(method, key, secret, **params):
     return api(method, **params, apiSig=rand + sig)
 
 
+def accepted_problems(subs):
+    """First accepted submission of each problem."""
+    solved = {}
+    for s in subs:
+        if s.get("verdict") != "OK" or "contestId" not in s["problem"]:
+            continue
+        p = s["problem"]
+        k = f"{p['contestId']}{p['index']}"
+        entry = {"contest": p["contestId"], "index": p["index"], "name": p["name"],
+                 "rating": p.get("rating", 0), "tags": p.get("tags", []),
+                 "time": s["creationTimeSeconds"], "during": s["author"]["participantType"]}
+        if k not in solved or entry["time"] < solved[k]["time"]:
+            solved[k] = entry
+    return solved
+
+
+def edu_problem(path):
+    """(contest, letter) of a Codeforces EDU file, from its link or from config.json."""
+    path = Path(path)
+    head = (ROOT / path).read_text(encoding="utf-8", errors="replace")[:1500]
+    m = re.search(r"/practice/contest/(\d+)/problem/([A-Z]\d?)", head)
+    if m:
+        return int(m.group(1)), m.group(2)
+    for contest, folder in CONFIG.get("edu_contests", {}).items():
+        if path.parent.as_posix() == f"EDU/{folder}":
+            return int(contest), path.stem
+    return None
+
+
 def load_codeforces():
     """Returns (cache, live). live=False means there was no connection."""
     cache = {"solved": {}, "contests": {}, "unfinished": [], "finished_max": 0}
@@ -116,17 +145,7 @@ def load_codeforces():
     except Exception as e:
         say(f"Codeforces did not answer ({e}). Using the last saved data.")
         return cache, False
-    solved = {}
-    for s in subs:
-        if s.get("verdict") != "OK" or "contestId" not in s["problem"]:
-            continue
-        p = s["problem"]
-        k = f"{p['contestId']}{p['index']}"
-        entry = {"contest": p["contestId"], "index": p["index"], "name": p["name"],
-                 "rating": p.get("rating", 0), "tags": p.get("tags", []),
-                 "time": s["creationTimeSeconds"], "during": s["author"]["participantType"]}
-        if k not in solved or entry["time"] < solved[k]["time"]:
-            solved[k] = entry
+    solved = accepted_problems(subs)
     used = {str(v["contest"]) for v in solved.values()} | {
         p.name for p in (ROOT / "Codeforces").glob("*") if p.is_dir()}
     cache = {
@@ -154,8 +173,12 @@ def import_accepted(cache, dry):
     except Exception as e:
         say(f"Could not import from Codeforces: {e}")
         return
+    # Your key also shows private contests and EDU, which the public list leaves out.
+    cache["solved"].update(accepted_problems(subs))
     count = missing_source = 0
-    seen = set()
+    # EDU problems already saved under EDU/ must not be imported again as gym.
+    seen = {edu_problem(f.relative_to(ROOT)) for f in (ROOT / "EDU").rglob("*")
+            if f.is_file() and f.suffix.lower() in CODE}
     for s in subs:  # newest first: keeps the latest accepted version
         p = s["problem"]
         if s.get("verdict") != "OK" or "contestId" not in p:
@@ -225,6 +248,12 @@ def describe(path, cache):
         info["accepted"] = bool(s)
         if s:
             info.update(name=s["name"], rating=s["rating"], tags=s["tags"], during=s["during"])
+    elif judge == "EDU" and full.exists() and edu_problem(p):
+        contest, letter = edu_problem(p)
+        s = cache["solved"].get(f"{contest}{letter}")
+        info["id"] = f"{info['group']}/{stem}"
+        if s:
+            info.update(name=s["name"], accepted=True)
     elif judge == "CSES" and stem.isdigit():
         info["url"] = info["url"] or f"https://cses.fi/problemset/task/{stem}"
     elif info["group"]:
