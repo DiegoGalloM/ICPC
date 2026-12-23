@@ -179,6 +179,8 @@ def import_accepted(cache, dry):
     # EDU problems already saved under EDU/ must not be imported again as gym.
     seen = {edu_problem(f.relative_to(ROOT)) for f in (ROOT / "EDU").rglob("*")
             if f.is_file() and f.suffix.lower() in CODE}
+    # A solution that was here before and is gone now was deleted on purpose: leave it out.
+    known = set(git("log", "--all", "--format=", "--name-only", check=False).stdout.splitlines())
     for s in subs:  # newest first: keeps the latest accepted version
         p = s["problem"]
         if s.get("verdict") != "OK" or "contestId" not in p:
@@ -188,7 +190,8 @@ def import_accepted(cache, dry):
             continue
         seen.add((cid, p["index"]))
         folder = ROOT / ("Gym" if cid >= 100000 else "Codeforces") / str(cid)
-        if any((folder / (p["index"] + e)).exists() for e in CODE):
+        files = [folder / (p["index"] + e) for e in CODE]
+        if any(f.exists() or f.relative_to(ROOT).as_posix() in known for f in files):
             continue
         source = s.get("source")
         if s.get("sourceBase64"):
