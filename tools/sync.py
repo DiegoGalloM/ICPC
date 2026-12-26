@@ -25,10 +25,12 @@ import os
 import random
 import re
 import shutil
+import ssl
 import string
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime
@@ -86,11 +88,32 @@ def changed_files():
 
 
 # ----------------------------------------------------------- Codeforces
+def fetch_with_windows(url, reason):
+    """Some Python installs lack the certificates to verify Codeforces. Windows' own
+    curl uses the Windows certificate store. The certificate is still verified."""
+    curl = Path(os.environ.get("SystemRoot", r"C:\Windows")) / "System32" / "curl.exe"
+    if not curl.exists():
+        raise reason
+    # The address goes through stdin, so the signed request is not visible in the process list.
+    r = subprocess.run([str(curl), "--silent", "--show-error", "--fail", "--max-time", "60",
+                        "--user-agent", "icpc-practice-sync", "--config", "-"],
+                       input=f'url = "{url}"\n'.encode(), capture_output=True,
+                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    if r.returncode != 0:
+        raise RuntimeError("Windows could not connect either: " + r.stderr.decode("utf-8", "replace").strip())
+    return json.loads(r.stdout.decode("utf-8"))
+
+
 def api(method, **params):
     url = f"https://codeforces.com/api/{method}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers={"User-Agent": "icpc-practice-sync"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        data = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            data = json.load(r)
+    except urllib.error.URLError as e:
+        if not isinstance(e.reason, ssl.SSLCertVerificationError):
+            raise
+        data = fetch_with_windows(url, e)
     if data.get("status") != "OK":
         raise RuntimeError(data.get("comment", "Codeforces API error"))
     return data["result"]
@@ -411,7 +434,7 @@ def main():
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args()
     now = time.time()
-    say(f"== {datetime.now():%Y-%m-%d %H:%M}")
+    say(f"== {datetime.now():%Y-%m-%d %H:%M} ({'automatic' if a.auto else 'manual'})")
 
     cache, live = load_codeforces()
     if live:
